@@ -1,23 +1,11 @@
+# Hi, I'm Auishik Pyne 👋
+AI/ML engineer building LLM applications, RAG systems and agent workflows in Python.
 
-### Hi there, I'm Auishik 👋
+- 🤖 Built **Verdikt**, an agentic app for law firms with human-in-the-loop review
+- 📊 Evaluated LLM responses at Meta
+- 🗣️ Shipped speech ML to production at REVE Systems
+- 🎓 MS in Computer Science (Machine Learning), Georgia Tech
 
+**Tools:** Python · TypeScript · PyTorch · LangChain · FAISS · FastAPI · Docker · AWS · GCP
 
-
-- 🔭 I’m currently working on multiple ML projects
-- 🌱 I’m currently learning everything 🤣
-- 👯 I’m looking to collaborate on various open source projects
-- 🥅 2026 Goals: Level up my programming and ML skills
-- ⚡ Fun fact: I love listening Music and playing PC games
-
-
-[![Auishik's GitHub stats](https://github-readme-stats.vercel.app/api?username=auishikpyne&theme=radical)](https://github.com/auishikpyne/github-readme-stats)
-
-
-
-
-
-
-[email]: auishikpyne@gmail.com
-[twitter]: https://twitter.com/AuishikP
-
-[linkedin]: https://www.linkedin.com/in/auishikpyne/
+[Portfolio](https://auishikpyne.github.io) · [Verdikt](https://auishikpyne.github.io/projects/verdikt) · [LinkedIn](https://www.linkedin.com/in/auishikpyne/) · auishikpyne@gmail.com
